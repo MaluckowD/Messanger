@@ -1,0 +1,28 @@
+.chatHeader {
+  padding: 24px 32px;
+  border-bottom: 1px solid rgba(0, 255, 65, 0.1);
+  background: linear-gradient(
+    180deg,
+    rgba(26, 26, 26, 0.9) 0%,
+    rgba(17, 17, 17, 0.95) 100%
+  );
+}
+
+.chatHeader__title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.chatHeader__title h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.chatHeader__description {
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin-top: 8px;
+}

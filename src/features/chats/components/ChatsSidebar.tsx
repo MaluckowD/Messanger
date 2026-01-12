@@ -1,5 +1,5 @@
 import { ActiveChats } from "./ActiveChats";
-import { ChatNavigation } from "./chatNavigation";
+import { ChatNavigation } from "./ChatNavigation";
 import s from "./ChatsSidebar.module.css";
 
 export const ChatsSidebar = () => {

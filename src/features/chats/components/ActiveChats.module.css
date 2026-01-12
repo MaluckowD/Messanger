@@ -1,0 +1,60 @@
+.activeChats {
+  background: linear-gradient(
+    180deg,
+    rgba(26, 26, 26, 0.8) 0%,
+    rgba(17, 17, 17, 0.9) 100%
+  );
+  border: 1px solid rgba(0, 255, 65, 0.15);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.activeChats__header {
+  padding: 20px;
+  border-bottom: 1px solid rgba(0, 255, 65, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.activeChats__header h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--nuclear-green);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.activeChats__content {
+  padding: 20px;
+}
+
+.activeChats__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.emptyChatsState {
+  text-align: center;
+  padding: 60px 40px;
+  color: var(--text-muted);
+}
+
+.emptyChatsState__icon {
+  font-size: 48px;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.emptyChatsState__title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: var(--text-secondary);
+}
+
+.emptyChatsState__description {
+  font-size: 14px;
+  line-height: 1.5;
+}
