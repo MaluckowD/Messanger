@@ -1,20 +1,14 @@
-import { useState } from "react";
 import s from "./Auth.module.css";
 import { LoginForm, RegistrationForm } from "../../features/auth/components";
+import { useChoiceAuthForm } from "../../features/auth/hooks";
 
 export const Auth = () => {
-  const [isLoginFormOpen, setIsLoginFormOpen] = useState(true);
-  const [isRegisterFormOpen, setIsRegisterFormOpen] = useState(false);
-
-  const openLoginForm = () => {
-    setIsRegisterFormOpen(false);
-    setIsLoginFormOpen(true);
-  };
-
-  const openRegisterForm = () => {
-    setIsLoginFormOpen(false);
-    setIsRegisterFormOpen(true);
-  };
+  const {
+    openLoginForm,
+    isLoginFormOpen,
+    openRegisterForm,
+    isRegisterFormOpen,
+  } = useChoiceAuthForm();
 
   return (
     <div className={s.auth}>

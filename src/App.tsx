@@ -1,8 +1,8 @@
-// import { Auth } from "./app/auth/Auth";
+import { Auth } from "./app/auth/Auth";
 import { Chats } from "./app/chats/Chats";
 
 function App() {
-  return <Chats />;
+  return <Auth />;
 }
 
 export default App;
